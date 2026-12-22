@@ -267,6 +267,21 @@ footer a{color:var(--lemon)}
 .store-group h3{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;font-size:1.15rem;margin:0 0 6px;color:var(--sky-deep)}
 .store-group ul{list-style:none;margin:0;padding:0}
 
+/* hero tagline, proof, zoom */
+.hero h1 span{display:inline-block}
+.tagline{font-family:"Huninn","Noto Sans TC",sans-serif;font-size:clamp(1.75rem,3.6vw,2.6rem);line-height:1.35;margin:0 0 18px;color:var(--ink)}
+@media (min-width:900px){.hero{padding:56px 0 88px}.hero .logo{width:300px;margin-bottom:12px}.hero h1{margin-bottom:12px}.hero .intro{margin-bottom:22px}.countdown{margin-bottom:22px}}
+.proof{margin:20px 0 0;font-size:.95rem;font-weight:500}
+@media (max-width:899px){.hero{padding:28px 0 72px;gap:44px}.hero .logo{width:200px;margin-bottom:10px}.hero h1{font-size:1.05rem;margin-bottom:10px}.tagline{margin-bottom:14px}.hero .intro{padding:14px 18px;margin-bottom:18px}.price .now{font-size:2rem}.countdown{margin-bottom:18px}.proof{margin-top:16px;font-size:.88rem}}
+.gets{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.gets li{background:var(--paper);border:2.5px solid var(--ink);border-radius:18px;box-shadow:4px 4px 0 var(--ink);padding:16px 20px}
+.gets b{display:block;font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;font-size:1.3rem;color:var(--red)}
+#zoombox{border:2.5px solid var(--ink);border-radius:18px;padding:0;width:min(1440px,96vw);max-width:none;max-height:92vh;overflow:auto;background:#fff}
+#zoombox::backdrop{background:rgba(36,48,58,.75)}
+.zoom-in{display:flex}.zoom-in img{width:50%}
+@media (max-width:899px){.zoom-in{flex-direction:column-reverse}.zoom-in img{width:100%}}
+#zoomX{position:sticky;top:10px;left:calc(100% - 58px);z-index:1;width:48px;height:48px;margin-bottom:-48px;border-radius:50%;border:2.5px solid var(--ink);background:var(--lemon);color:var(--ink);font-size:1.1rem;cursor:pointer}
+
 /* emphasis */
 strong{font-weight:700;color:var(--ink);background:linear-gradient(transparent 60%,rgba(255,228,92,.9) 0);padding:0 2px}
 .steps li.calc-step strong{background:linear-gradient(transparent 60%,rgba(238,117,34,.35) 0)}
@@ -343,8 +358,9 @@ footer{padding-bottom:110px}
 <path fill-rule="nonzero" fill="rgb(28.23%, 74.51%, 89.80%)" fill-opacity="1" d="M 568.59 434.53 C 568.60 432.63 569.21 431.34 570.91 430.73 C 571.58 430.48 572.24 430.19 572.91 429.92 C 573.44 430.10 573.96 430.28 574.76 430.55 C 574.96 430.74 575.38 431.12 575.84 431.55 L 575.84 434.37 C 575.38 435.22 574.42 435.77 573.71 436.60 L 571.95 436.60 C 570.91 435.96 569.82 435.28 568.59 434.53 "/>
 </svg>
 </div>
-      <h1>《好嘉伙》Vol.001　嘉義人的一日三餐</h1>
-      <p class="intro"><strong>八位在嘉義生活的人</strong>，帶你看他們去哪裡買菜、一天三餐吃什麼。附 <strong>30 個私房採買點與愛店地圖</strong>。</p>
+      <h1><span>《好嘉伙》Vol.001</span> <span>嘉義人的一日三餐</span></h1>
+      <p class="tagline">嘉義人都去哪裡買菜，<br>三餐吃什麼？</p>
+      <p class="intro">我問了<strong>八位在嘉義生活的人</strong>，把答案做成這本小誌，附 <strong>30 個私房採買點與愛店地圖</strong>。</p>
       <div class="price">
         <span class="now"><small>售價</small>NT$300</span>
       </div>
@@ -353,6 +369,7 @@ footer{padding-bottom:110px}
         <a class="btn solid js-form" href="#">我要購買 <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn line" href="#preview">先翻翻看</a>
       </div>
+      <p class="proof">從基隆到屏東，<a href="#where">20 家書店有售</a>・嘉義市政府二地居計畫支持</p>
     </div>
     <div class="cover-wrap">
 <div class="sticker round" aria-hidden="true"><span>現貨<b>約 3 天</b>寄出</span></div>
@@ -373,7 +390,7 @@ footer{padding-bottom:110px}
 <section class="preview" id="preview" aria-labelledby="preview-h">
   <div class="wrap">
     <p class="eyebrow">PREVIEW</p><h2 id="preview-h">翻翻看</h2>
-    <p class="lede">點右頁往後翻，點左頁往前翻。</p>
+    <p class="lede">點左右頁翻書，想看清楚就按放大。</p>
     <div class="book-stage">
       <div class="book" id="book" role="region" aria-roledescription="翻頁試閱" aria-label="好嘉伙內頁試閱">
         <div class="page pl"><img id="imgL" alt=""></div>
@@ -386,6 +403,7 @@ footer{padding-bottom:110px}
         <div class="book-nav">
           <button type="button" id="next" aria-label="下一頁">‹</button>
           <span class="count" id="count"></span>
+          <button type="button" id="zoom" aria-label="放大這兩頁" style="width:auto;padding:0 14px;border-radius:999px;font-size:1rem">放大</button>
           <button type="button" id="prev" aria-label="上一頁">›</button>
         </div>
       </div>
@@ -397,7 +415,11 @@ footer{padding-bottom:110px}
   <div class="wrap split">
     <header><p class="eyebrow">INSIDE</p><h2 id="inside-h">書裡有什麼</h2></header>
     <div>
-      <p class="inside-line">八位受訪者的一日三餐，<br>附 30 個私房採買點與愛店地圖。</p>
+      <ul class="gets">
+        <li><b>8 位受訪者</b>從住了六十年的辦桌總鋪師，到剛搬來半年的咖啡店店員。</li>
+        <li><b>30 個私房採買點</b>從買菜、外食到咖啡點心，附地圖。</li>
+        <li><b>每人一道拿手菜</b>像 C.PIC_ 用詢問拼回來的家鄉叉燒。</li>
+      </ul>
       <details style="margin-top:24px"><summary>書籍資料</summary><div class="body"><dl class="meta">
         <dt>書名</dt><dd>好嘉伙 Vol.001　嘉義人的一日三餐</dd>
         <dt>規格</dt><dd>B5，32 頁，裸背穿線，數位印刷</dd>
@@ -415,7 +437,7 @@ footer{padding-bottom:110px}
   <div class="wrap split">
     <header><p class="eyebrow">WHY</p><h2 id="why-h">為什麼做這本書</h2></header>
     <div class="card">
-      <p>2026 年，我住進嘉義，開始問遇見的人：<strong>你都去哪裡買菜？一日三餐都吃些什麼？</strong>後來，這些回答就長成了這本小誌。</p>
+      <p>以前寫專欄，我偶爾會跑到嘉義採訪。2026 年住進來以後，我開始問遇見的人：<strong>你都去哪裡買菜？一日三餐都吃些什麼？</strong>後來，這些回答就長成了這本小誌。</p>
       <p class="sign">珊 Aasta（吳佩珊）</p>
     </div>
   </div>
@@ -447,8 +469,8 @@ footer{padding-bottom:110px}
               </div>
             </div>
           </li>
-          <li><b>轉帳</b><p>帳號在訂購表單上。</p></li>
-          <li><b>填訂購表單</b><p>附上轉帳帳號後五碼。</p></li>
+          <li><b>打開表單，轉帳</b><p>轉帳帳號就在表單最上面。</p></li>
+          <li><b>填資料送出</b><p>收件地址和帳號後五碼，大約一分鐘。</p></li>
           <li><b>等收書</b><p>確認收款後傳訊息通知你。</p></li>
         </ol>
         <div class="actions" style="margin-top:36px"><a class="btn solid js-form" href="#">前往訂購表單 <span class="arr" aria-hidden="true">→</span></a></div>
@@ -476,6 +498,8 @@ footer{padding-bottom:110px}
 </section>
 
 </main>
+
+<dialog id="zoombox" aria-label="放大試閱"><button type="button" id="zoomX" aria-label="關閉">✕</button><div class="zoom-in"><img id="zoomL" alt=""><img id="zoomR" alt=""></div></dialog>
 
 <footer>
   <div class="wrap">
@@ -506,7 +530,7 @@ wire(".js-form",FORM_URL,"訂購表單即將開放");
     const books=P*k;
     detail.textContent=`書款 ${P} × ${k} 本 = ${books} 元　運費 ${fee} 元`;
     total.textContent=fmt(books+fee);total.classList.add("bump");setTimeout(()=>total.classList.remove("bump"),180);
-    save.textContent="";
+    save.textContent=k===1?"和朋友一起買兩本，運費一樣 60 元，平均一本 330 元。":`運費一樣 60 元，平均一本 ${Math.round((books+fee)/k)} 元。`;
   }
   document.getElementById("minus").onclick=()=>{q.value=Math.max(1,n()-1);calc();};
   document.getElementById("plus").onclick=()=>{q.value=n()+1;calc();};
@@ -543,7 +567,7 @@ const CAPS=[["目錄與版權頁","點單形式的目錄，一共四個章節"],
         leaf=document.getElementById("leaf"),F=document.getElementById("leafF"),B=document.getElementById("leafB"),
         prev=document.getElementById("prev"),next=document.getElementById("next"),cap=document.getElementById("cap"),count=document.getElementById("count");
   const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let i=0,busy=false;
+  let i=1,busy=false; /* 從跨頁彩圖開始，往前翻可看目錄 */
   function render(){L.src=PAGES[i][0];R.src=PAGES[i][1];
     L.alt=CAPS[i][0]+"（左頁）";R.alt=CAPS[i][0]+"（右頁）";
     cap.innerHTML="<b>"+CAPS[i][0]+"</b>"+CAPS[i][1];count.textContent=(i+1)+" / "+PAGES.length;
@@ -564,6 +588,9 @@ const CAPS=[["目錄與版權頁","點單形式的目錄，一共四個章節"],
     leaf.style.transform="rotateY("+(forward?180:-180)+"deg)";
     setTimeout(()=>{i=j;render();leaf.style.display="none";leaf.classList.remove("flipping");busy=false;},920);
   }
+  const box=document.getElementById("zoombox"),zr=document.getElementById("zoomR"),zl=document.getElementById("zoomL");
+  document.getElementById("zoom").onclick=()=>{zr.src=PAGES[i][1];zl.src=PAGES[i][0];zr.alt=R.alt;zl.alt=L.alt;box.showModal();box.scrollTop=0;};
+  document.getElementById("zoomX").onclick=()=>box.close();
   prev.onclick=()=>flip(-1); next.onclick=()=>flip(1);
   book.addEventListener("click",e=>{const r=book.getBoundingClientRect();flip(e.clientX-r.left<r.width/2?1:-1);});
   book.tabIndex=0; book.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")flip(1);if(e.key==="ArrowRight")flip(-1);});
