@@ -416,6 +416,21 @@ footer{padding-bottom:110px}
 }
 a .nb{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 @media (max-width:1199px){.hero-band .star{display:none}}
+/* 三段縮短：回答、訂購、書店 */
+.answers{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:12px;text-align:left}
+.answers li{display:grid;grid-template-columns:128px 1fr;align-items:center;background:#FFF8EC;border-radius:6px;overflow:hidden;font-weight:500;line-height:1.55;padding-right:16px;gap:16px}
+.who{background:#C2222A;color:#FFE9A0;padding:12px 8px;text-align:center;font-size:.78rem;line-height:1.5;align-self:stretch;display:grid;align-content:center}
+.who b{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;font-size:1.25rem;color:#FFE45C}
+.why .punch{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;font-size:1.45rem;line-height:1.5;margin:0;max-width:none}
+.how1{margin:0 0 24px;font-size:1.1rem}
+#buy details{margin:24px 0 0;max-width:460px}
+.where-c{max-width:860px;text-align:center}
+.where-c .lede{margin:0 auto}
+.where-c .actions{justify-content:center}
+.where-c details{margin:32px 0 0;text-align:left;display:block}
+.where-c .stores{padding:4px 22px 18px}
+@media (max-width:759px){.why .punch{text-align:center}.how1{margin:0;text-align:center}.buy-wrap{gap:22px}.payee{margin:-6px 0 0}#buy details{margin:0;width:100%;text-align:left}}
+@media (max-width:420px){.answers li{grid-template-columns:112px 1fr;gap:12px;padding-right:12px;font-size:.98rem}}
 </style>
 </head>
 <body>
@@ -525,16 +540,12 @@ a .nb{text-decoration:underline;text-decoration-thickness:1px;text-underline-off
     <img data-page="1,1" class="street" width="700" height="460" alt="嘉義夜晚的街景">
     <div>
       <h2 id="why-h">「你都去哪裡買菜？」</h2>
-      <p>以前寫專欄，我偶爾會跑到嘉義採訪。2026 年住進來以後，我開始問遇見的人：你都去哪裡買菜？一日三餐都吃些什麼？</p>
-      <p>後來，這些回答就長成了這本小誌。</p>
-      <p class="sign">珊 Aasta（吳佩珊），作者・攝影</p>
-      <details><summary>書籍資料</summary><div class="body"><dl class="meta">
-        <dt>規格</dt><dd>B5，32 頁，裸背穿線，數位印刷</dd>
-        <dt>插畫</dt><dd>日召設計 Clear Design</dd>
-        <dt>編排設計</dt><dd>力口工作室 Lico_Studio_</dd>
-        <dt>出版</dt><dd>2026 年 10 月</dd>
-        <dt>ISBN</dt><dd>978-626-01-7115-5</dd>
-      </dl></div></details>
+      <ul class="answers">
+        <li><span class="who"><b>C.PIC_</b>嘉義資歷 3 年</span><span>前一天先用 LINE，跟豬肉攤訂好肉。</span></li>
+        <li><span class="who"><b>竹方</b>嘉義資歷 7 年</span><span>目標明確，直奔熟食區。</span></li>
+        <li><span class="who"><b>金蔭阿嬤</b>嘉義資歷 60 年</span><span>有自己的一條買菜路線。</span></li>
+      </ul>
+      <p class="punch">結果，<span class="nb">這幾條路線都經過東市場。</span></p>
     </div>
   </div>
 </section>
@@ -558,32 +569,35 @@ a .nb{text-decoration:underline;text-decoration-thickness:1px;text-underline-off
     </div>
     <div>
       <h2 id="buy-h">帶一本回家</h2>
-      <ol class="how">
-        <li>打開訂購表單，照上面的帳號轉帳。</li>
-        <li><span>填收件地址和帳號後五碼，<span class="nb">大約一分鐘。</span></span></li>
-        <li><span>確認收款後我會傳訊息給你，<span class="nb">大約三天寄出。</span></span></li>
-      </ol>
+      <p class="how1">表單裡有轉帳帳號，<span class="nb">填完大約三天寄出。</span></p>
       <a class="btn solid js-form" href="#">前往訂購表單 <span class="arr" aria-hidden="true">→</span></a>
       <p class="payee">轉帳戶名：吳佩珊（玉山銀行）</p>
+      <details><summary>書籍資料</summary><div class="body"><dl class="meta">
+        <dt>規格</dt><dd>B5，32 頁，裸背穿線，數位印刷</dd>
+        <dt>插畫</dt><dd>日召設計 Clear Design</dd>
+        <dt>編排設計</dt><dd>力口工作室 Lico_Studio_</dd>
+        <dt>出版</dt><dd>2026 年 10 月</dd>
+        <dt>ISBN</dt><dd>978-626-01-7115-5</dd>
+      </dl></div></details>
     </div>
   </div>
 </section>
 
 <section class="where" id="where" aria-labelledby="where-h">
-  <div class="wrap split">
+  <div class="wrap where-c">
     <header>
       <h2 id="where-h">去書店翻翻看</h2>
-      <p class="lede">從基隆到屏東，20 家書店有售。點店名可以看書店的 IG，出發前先問問還有沒有書。</p>
+      <p class="lede"><span class="nb">島呼冊店、洪雅書房、三餘書店⋯⋯</span><span class="nb">從基隆到屏東，共 20 家。</span></p>
       <div class="actions" style="margin-top:24px"><a class="btn line" href="https://www.google.com/maps/d/viewer?mid=1WPQbWnUbqu22KeqKjXrrxoR3BNeWv4Q" target="_blank" rel="noopener">看寄售地圖 <span class="arr" aria-hidden="true">↗</span></a></div>
     </header>
-    <div class="where-body">
+    <details class="where-body"><summary>看 20 家書店名單</summary>
       <div class="stores">
         <div class="store-group"><h3>嘉義</h3><ul><li><a href="https://www.instagram.com/tofubooks.chiayi/" target="_blank" rel="noopener"><span class="nb">島呼冊店 ×</span> <span class="nb">台灣圖書室</span></a></li><li><a href="https://www.instagram.com/hoanya_bookstore/" target="_blank" rel="noopener">洪雅書房</a></li><li>渺渺書店</li><li><a href="https://www.instagram.com/lcbookstore.jj/" target="_blank" rel="noopener">良昌冊店</a></li><li><a href="https://www.instagram.com/book052212430/" target="_blank" rel="noopener">仁偉書局</a><small>民雄</small></li><li><a href="https://www.instagram.com/puzi_haoshushi/" target="_blank" rel="noopener">朴子好書室</a><small>朴子</small></li></ul></div>
         <div class="store-group"><h3>基隆・雙北</h3><ul><li><a href="https://www.instagram.com/bbeastbooks/" target="_blank" rel="noopener">小獸書屋</a><small>基隆</small></li><li><a href="https://www.instagram.com/jiejiebooks/" target="_blank" rel="noopener">街階書店</a><small>台北</small></li><li><a href="https://www.instagram.com/jinfeng_books/" target="_blank" rel="noopener">金鳳書苑</a><small>台北士林</small></li><li><a href="https://www.instagram.com/bookboating/" target="_blank" rel="noopener">楫文社</a><small>新北永和</small></li></ul></div>
         <div class="store-group"><h3>新竹・台中・南投・雲林</h3><ul><li><a href="https://www.instagram.com/bookingbook2022/" target="_blank" rel="noopener">想，做書店</a><small>新竹</small></li><li><a href="https://www.instagram.com/aftertaste136/" target="_blank" rel="noopener">回甘 AFTERTASTE</a><small>台中</small></li><li><a href="https://www.instagram.com/nt_culture_loft_bookstore/" target="_blank" rel="noopener">文巢獨立書店</a><small>南投</small></li><li><a href="https://www.instagram.com/tuku3reads/" target="_blank" rel="noopener">三閱書店</a><small>雲林土庫</small></li></ul></div>
         <div class="store-group"><h3>台南・高雄・屏東</h3><ul><li><a href="https://www.instagram.com/tousouthwind_cafe/" target="_blank" rel="noopener">透南風咖啡聚場</a><small>台南</small></li><li><a href="https://www.instagram.com/moonlightbooks.tainan/" target="_blank" rel="noopener">銀月書店</a><small>台南</small></li><li><a href="https://www.instagram.com/takaobookstw/" target="_blank" rel="noopener">三餘書店</a><small>高雄</small></li><li><a href="https://www.instagram.com/citywindbooks/" target="_blank" rel="noopener">承風書店</a><small>高雄</small></li><li><a href="https://www.instagram.com/muwu__studio/" target="_blank" rel="noopener">小沐屋書店</a><small>屏東</small></li><li><a href="https://www.instagram.com/akauwbooks/" target="_blank" rel="noopener">繫。本屋</a><small>屏東</small></li></ul></div>
       </div>
-    </div>
+    </details>
   </div>
 </section>
 
