@@ -267,6 +267,12 @@ footer a{color:var(--lemon)}
 .store-group h3{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;font-size:1.15rem;margin:0 0 6px;color:var(--sky-deep)}
 .store-group ul{list-style:none;margin:0;padding:0}
 
+.foot{display:grid;gap:28px}
+@media (min-width:900px){.foot{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}}
+.foot p{margin:0 0 10px}
+.foot .foot-h{font-family:"Huninn","Noto Sans TC",sans-serif;font-size:1.25rem}
+.foot-s{opacity:.8;font-size:.88rem}
+
 /* hero tagline, proof, zoom */
 .hero h1 span{display:inline-block}
 .tagline{font-family:"Huninn","Noto Sans TC",sans-serif;font-size:clamp(1.75rem,3.6vw,2.6rem);line-height:1.35;margin:0 0 18px;color:var(--ink)}
@@ -502,8 +508,17 @@ footer{padding-bottom:110px}
 <dialog id="zoombox" aria-label="放大試閱"><button type="button" id="zoomX" aria-label="關閉">✕</button><div class="zoom-in"><img id="zoomL" alt=""><img id="zoomR" alt=""></div></dialog>
 
 <footer>
-  <div class="wrap">
-    <p style="margin:0">聯絡：<a href="mailto:work.aasta@gmail.com">work.aasta@gmail.com</a>　Instagram <a href="https://www.instagram.com/3_s_photo/">@3_s_photo</a><br>負責人與收款人：吳佩珊</p>
+  <div class="wrap foot">
+    <div>
+      <p class="foot-h">有問題，直接找我</p>
+      <p>我是珊 Aasta（吳佩珊），這本書的作者。訂單由我一個人處理，寄出前後有任何問題都可以問我。</p>
+      <p>Email <a href="mailto:work.aasta@gmail.com">work.aasta@gmail.com</a><br>Instagram <a href="https://www.instagram.com/3_s_photo/" target="_blank" rel="noopener">@3_s_photo</a></p>
+    </div>
+    <div>
+      <p class="foot-h">轉帳前可以核對</p>
+      <p>收款戶名是「吳佩珊」，和訂購表單上的一樣。</p>
+      <p class="foot-s">《好嘉伙》Vol.001・ISBN 978-626-01-7115-5<br>嘉義市政府「115 年二地居－游牧者（Nomads）計畫」支持</p>
+    </div>
   </div>
 </footer>
 
