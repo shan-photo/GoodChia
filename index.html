@@ -267,18 +267,9 @@ footer a{color:var(--lemon)}
 .store-group h3{font-family:"Huninn","Noto Sans TC",sans-serif;font-weight:400;font-size:1.15rem;margin:0 0 6px;color:var(--sky-deep)}
 .store-group ul{list-style:none;margin:0;padding:0}
 
-/* ebook */
-.ebook{padding:72px 0}
-.ebook-card{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:center;background:var(--lemon);border:2.5px solid var(--ink);border-radius:var(--r);box-shadow:var(--shadow-lg);padding:36px 32px;position:relative;overflow:hidden}
-.ebook-card::after{content:"";position:absolute;right:-40px;bottom:-40px;width:220px;height:220px;border-radius:50%;background-image:radial-gradient(var(--orange) 30%,transparent 32%);background-size:14px 14px;opacity:.35;pointer-events:none}
-.ebook-card h2{margin-bottom:10px}
-.ebook-card .lede{color:var(--ink)}
-.ebook-card .actions{position:relative;z-index:1}
-@media (min-width:900px){.ebook-card{grid-template-columns:minmax(0,1fr) auto;padding:44px 52px}}
-
 /* emphasis */
 strong{font-weight:700;color:var(--ink);background:linear-gradient(transparent 60%,rgba(255,228,92,.9) 0);padding:0 2px}
-.ebook-card strong,.steps li.calc-step strong{background:linear-gradient(transparent 60%,rgba(238,117,34,.35) 0)}
+.steps li.calc-step strong{background:linear-gradient(transparent 60%,rgba(238,117,34,.35) 0)}
 .for-list strong{background:none;padding:0}
 /* price tiles */
 .price-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -316,7 +307,7 @@ footer{padding-bottom:110px}
 <body>
 <nav class="nav" aria-label="主選單"><div class="nav-in">
   <a class="nav-brand" href="#top"><span class="dot" aria-hidden="true"></span>Good Chia! <span style="font-weight:500;opacity:.7">Vol.001</span></a>
-  <div class="nav-links"><a href="#preview">翻翻看</a><a href="#inside-h">書裡有什麼</a><a href="#buy">線上訂購</a><a href="#where">哪裡買得到</a><a href="#ebook">電子書</a></div>
+  <div class="nav-links"><a href="#preview">翻翻看</a><a href="#inside-h">書裡有什麼</a><a href="#buy">線上訂購</a><a href="#where">哪裡買得到</a></div>
   <a class="btn solid js-form" href="#">我要購買</a>
 </div></nav>
 
@@ -478,21 +469,8 @@ footer{padding-bottom:110px}
         <div class="store-group"><h3>嘉義</h3><ul><li>島呼冊店</li><li>洪雅書房</li><li>渺渺書店</li><li>良昌冊店</li><li>仁偉書局（民雄）</li><li>朴子好書室（朴子）</li></ul></div>
         <div class="store-group"><h3>基隆・雙北</h3><ul><li>小獸書屋（基隆）</li><li>街階書店（台北）</li><li>金鳳書苑（台北士林）</li><li>楫文社（新北永和）</li></ul></div>
         <div class="store-group"><h3>新竹・台中</h3><ul><li>想，做書店（新竹）</li><li>回甘 aftertaste（台中）</li></ul></div>
-        <div class="store-group"><h3>台南・高雄・屏東</h3><ul><li>銀月書店（台南）</li><li>三餘書店（高雄）</li><li>承風書店（高雄）</li><li>小沐屋書店（屏東）</li></ul></div>
+        <div class="store-group"><h3>台南・高雄・屏東</h3><ul><li>銀月書店（台南）</li><li>三餘書店（高雄）</li><li>承風書店（高雄）</li><li>小沐屋書店（屏東）</li><li>繫。本屋（屏東）</li></ul></div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="ebook" id="ebook" aria-labelledby="ebook-h">
-  <div class="wrap">
-    <div class="ebook-card">
-      <div>
-        <p class="eyebrow">E-BOOK</p>
-        <h2 id="ebook-h">也有電子書</h2>
-        <p class="lede">在 Pubu 買，馬上就能讀。</p>
-      </div>
-      <div class="actions"><a class="btn solid" href="https://www.pubu.com.tw/magazine/701267" target="_blank" rel="noopener">到 Pubu 買電子書 <span class="arr" aria-hidden="true">↗</span></a></div>
     </div>
   </div>
 </section>
