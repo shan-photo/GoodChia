@@ -380,6 +380,42 @@ footer{padding-bottom:110px}
 .store-group a{text-decoration-thickness:1px;text-underline-offset:4px}
 .store-group a:hover{color:#B34A0A}
 @media (max-width:599px){.stores{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}.store-group small{display:block;margin:-6px 0 2px}.store-group h3{font-size:1.02rem}.store-group li{line-height:1.6;font-size:.98rem;display:list-item;list-style:none}.store-group li+li::before{content:none}.store-group a{display:inline-block;padding:4px 0}}
+.nb,.proof span{display:inline-block}.proof i{font-style:normal}
+/* 手機版：標題、短文、按鈕置中，清單維持靠左 */
+.intro,.lede,.proof,.why p,.spreads p,.how li,.foot p{text-wrap:pretty}
+@media (max-width:759px){
+  h2,.hero-text,.lede,.why-grid,.payee,.foot{text-align:center}
+  .hero .logo,.hero .intro,.lede,.why p{margin-left:auto;margin-right:auto}
+  .intro,.lede,.proof,.why p,.spreads p,.foot p{text-wrap:balance}
+  .why h2{margin-left:0}
+  .why .sign{margin:0 auto 24px!important}
+  .why details{text-align:left}
+  .price,.actions{justify-content:center}
+  .proof i{display:none}.proof span{display:block}
+  .book-bar{flex-direction:column;text-align:center;padding:16px;gap:12px}
+  .spreads li{flex-basis:78%;scroll-snap-align:center;text-align:center}
+  .buy-wrap{gap:28px}
+  .buy-wrap>div:last-child{display:contents}
+  #buy-h{order:-1;margin:0}
+  .how{margin:8px auto 0;max-width:22em}
+  .buy-wrap .btn{justify-self:center}
+  .payee{margin:-8px 0 0}
+  .where .btn{display:flex;width:max-content;margin-left:auto;margin-right:auto}
+}
+/* 頁首 */
+.hero-band{margin-top:-100px;padding-top:100px}
+.nav .btn{box-shadow:none}
+.nav .btn:hover{transform:none;background:#D9641A}
+@media (min-width:900px){
+  .hero{grid-template-columns:minmax(0,400px) minmax(0,500px);justify-content:center;gap:clamp(56px,8vw,112px);padding:52px 0 84px}
+  .cover{width:100%}
+  .hero .logo{width:240px;margin-bottom:14px}
+  .hero h1{font-size:1.15rem;margin-bottom:10px}
+  .tagline{font-size:clamp(2.05rem,3.4vw,2.75rem);margin-bottom:16px}
+  .hero .intro{text-wrap:balance;margin-bottom:20px}
+}
+a .nb{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+@media (max-width:1199px){.hero-band .star{display:none}}
 </style>
 </head>
 <body>
@@ -432,7 +468,7 @@ footer{padding-bottom:110px}
         <a class="btn solid js-form" href="#">我要購買 <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn line" href="#preview">先翻翻看</a>
       </div>
-      <p class="proof">從基隆到屏東，<a href="#where">20 家書店有售</a>・嘉義市政府二地居計畫支持</p>
+      <p class="proof"><span>從基隆到屏東，<a href="#where">20 家書店有售</a></span><i>・</i><span>嘉義市政府二地居計畫支持</span></p>
     </div>
     <div class="cover-wrap">
       <div class="cover">
@@ -524,8 +560,8 @@ footer{padding-bottom:110px}
       <h2 id="buy-h">帶一本回家</h2>
       <ol class="how">
         <li>打開訂購表單，照上面的帳號轉帳。</li>
-        <li>填收件地址和帳號後五碼，大約一分鐘。</li>
-        <li>確認收款後我會傳訊息給你，大約三天寄出。</li>
+        <li><span>填收件地址和帳號後五碼，<span class="nb">大約一分鐘。</span></span></li>
+        <li><span>確認收款後我會傳訊息給你，<span class="nb">大約三天寄出。</span></span></li>
       </ol>
       <a class="btn solid js-form" href="#">前往訂購表單 <span class="arr" aria-hidden="true">→</span></a>
       <p class="payee">轉帳戶名：吳佩珊（玉山銀行）</p>
@@ -542,7 +578,7 @@ footer{padding-bottom:110px}
     </header>
     <div class="where-body">
       <div class="stores">
-        <div class="store-group"><h3>嘉義</h3><ul><li><a href="https://www.instagram.com/tofubooks.chiayi/" target="_blank" rel="noopener">島呼冊店 × 台灣圖書室</a></li><li><a href="https://www.instagram.com/hoanya_bookstore/" target="_blank" rel="noopener">洪雅書房</a></li><li>渺渺書店</li><li><a href="https://www.instagram.com/lcbookstore.jj/" target="_blank" rel="noopener">良昌冊店</a></li><li><a href="https://www.instagram.com/book052212430/" target="_blank" rel="noopener">仁偉書局</a><small>民雄</small></li><li><a href="https://www.instagram.com/puzi_haoshushi/" target="_blank" rel="noopener">朴子好書室</a><small>朴子</small></li></ul></div>
+        <div class="store-group"><h3>嘉義</h3><ul><li><a href="https://www.instagram.com/tofubooks.chiayi/" target="_blank" rel="noopener"><span class="nb">島呼冊店 ×</span> <span class="nb">台灣圖書室</span></a></li><li><a href="https://www.instagram.com/hoanya_bookstore/" target="_blank" rel="noopener">洪雅書房</a></li><li>渺渺書店</li><li><a href="https://www.instagram.com/lcbookstore.jj/" target="_blank" rel="noopener">良昌冊店</a></li><li><a href="https://www.instagram.com/book052212430/" target="_blank" rel="noopener">仁偉書局</a><small>民雄</small></li><li><a href="https://www.instagram.com/puzi_haoshushi/" target="_blank" rel="noopener">朴子好書室</a><small>朴子</small></li></ul></div>
         <div class="store-group"><h3>基隆・雙北</h3><ul><li><a href="https://www.instagram.com/bbeastbooks/" target="_blank" rel="noopener">小獸書屋</a><small>基隆</small></li><li><a href="https://www.instagram.com/jiejiebooks/" target="_blank" rel="noopener">街階書店</a><small>台北</small></li><li><a href="https://www.instagram.com/jinfeng_books/" target="_blank" rel="noopener">金鳳書苑</a><small>台北士林</small></li><li><a href="https://www.instagram.com/bookboating/" target="_blank" rel="noopener">楫文社</a><small>新北永和</small></li></ul></div>
         <div class="store-group"><h3>新竹・台中・南投・雲林</h3><ul><li><a href="https://www.instagram.com/bookingbook2022/" target="_blank" rel="noopener">想，做書店</a><small>新竹</small></li><li><a href="https://www.instagram.com/aftertaste136/" target="_blank" rel="noopener">回甘 AFTERTASTE</a><small>台中</small></li><li><a href="https://www.instagram.com/nt_culture_loft_bookstore/" target="_blank" rel="noopener">文巢獨立書店</a><small>南投</small></li><li><a href="https://www.instagram.com/tuku3reads/" target="_blank" rel="noopener">三閱書店</a><small>雲林土庫</small></li></ul></div>
         <div class="store-group"><h3>台南・高雄・屏東</h3><ul><li><a href="https://www.instagram.com/tousouthwind_cafe/" target="_blank" rel="noopener">透南風咖啡聚場</a><small>台南</small></li><li><a href="https://www.instagram.com/moonlightbooks.tainan/" target="_blank" rel="noopener">銀月書店</a><small>台南</small></li><li><a href="https://www.instagram.com/takaobookstw/" target="_blank" rel="noopener">三餘書店</a><small>高雄</small></li><li><a href="https://www.instagram.com/citywindbooks/" target="_blank" rel="noopener">承風書店</a><small>高雄</small></li><li><a href="https://www.instagram.com/muwu__studio/" target="_blank" rel="noopener">小沐屋書店</a><small>屏東</small></li><li><a href="https://www.instagram.com/akauwbooks/" target="_blank" rel="noopener">繫。本屋</a><small>屏東</small></li></ul></div>
@@ -560,11 +596,11 @@ footer{padding-bottom:110px}
     <div>
       <p class="foot-h">珊 Aasta（吳佩珊）</p>
       <p>信箱 <a href="mailto:work.aasta@gmail.com">work.aasta@gmail.com</a><br>IG <a href="https://www.instagram.com/3_s_photo/" target="_blank" rel="noopener">@3_s_photo</a></p>
-      <p>一人作業，對帳和回覆沒辦法即時，請稍等我一下喔。</p>
+      <p><span class="nb">一人作業，對帳和回覆沒辦法即時，</span><span class="nb">請稍等我一下喔。</span></p>
     </div>
     <div>
       <p>轉帳戶名：吳佩珊（玉山銀行）</p>
-      <p class="foot-s">《好嘉伙》Vol.001・ISBN 978-626-01-7115-5<br>嘉義市政府「115 年二地居－游牧者（Nomads）計畫」支持</p>
+      <p class="foot-s">《好嘉伙》Vol.001・ISBN 978-626-01-7115-5<br><span class="nb">嘉義市政府「115 年二地居－</span><span class="nb">游牧者（Nomads）計畫」支持</span></p>
     </div>
   </div>
 </footer>
